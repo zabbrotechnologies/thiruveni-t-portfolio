@@ -865,12 +865,11 @@ Contact: thiruveni3108@gmail.com, +91 6369734124.`;
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
-        model: "inclusionai/ling-3.0-flash:free",
+        model: "openrouter/auto",
         messages: [
           { role: "system", content: systemPrompt },
           { role: "user", content: query }
-        ],
-        reasoning: { enabled: true }
+        ]
       })
     });
     
