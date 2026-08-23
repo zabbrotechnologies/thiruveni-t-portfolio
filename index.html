@@ -115,7 +115,7 @@
     
     /* Liquid Background */
     .liquid-bg-container { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-    .liquid-blob { position: absolute; filter: blur(90px); opacity: 0.6; animation: morph 20s ease-in-out infinite alternate; border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+    .liquid-blob { position: absolute; opacity: 0.6; animation: morph 20s ease-in-out infinite alternate; border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
     .blob-1 { top: -10%; left: -10%; width: 70vw; height: 70vw; max-width: 800px; max-height: 800px; background: radial-gradient(circle at center, rgba(255,178,182,0.8) 0%, rgba(255,178,182,0) 70%); animation-delay: 0s; }
     .blob-2 { bottom: -20%; right: -10%; width: 60vw; height: 60vw; max-width: 700px; max-height: 700px; background: radial-gradient(circle at center, rgba(124,42,52,0.3) 0%, rgba(124,42,52,0) 70%); animation-delay: -5s; }
     .blob-3 { top: 30%; left: 40%; width: 50vw; height: 50vw; max-width: 600px; max-height: 600px; background: radial-gradient(circle at center, rgba(180,200,240,0.6) 0%, rgba(180,200,240,0) 70%); animation-delay: -10s; }
@@ -708,7 +708,7 @@
         <a href="https://www.linkedin.com/in/thiru-veni-3a3a95383" target="_blank" rel="noopener" class="font-body-lg text-body-lg text-primary hover:text-burgundy transition-colors flex items-center gap-2">View Profile <span class="material-symbols-outlined" style="font-size:18px;">arrow_outward</span></a>
       </div>
       <div class="pt-4">
-        <a href="D:/Downloads/Thiruveni's Resume.pdf" download class="bg-primary text-on-primary font-label-caps text-label-caps px-8 py-4 rounded hover:bg-inverse-surface transition-colors duration-300 w-full flex justify-center items-center gap-2">Download Resume <span class="material-symbols-outlined" style="font-size:18px;">download</span></a>
+        <a href="assets/Thiruveni_Resume.pdf" download class="bg-primary text-on-primary font-label-caps text-label-caps px-8 py-4 rounded hover:bg-inverse-surface transition-colors duration-300 w-full flex justify-center items-center gap-2">Download Resume <span class="material-symbols-outlined" style="font-size:18px;">download</span></a>
       </div>
     </div>
   </div>
@@ -772,7 +772,7 @@
   <span class="material-symbols-outlined chat-open-icon icon-filled" style="font-size:28px;">smart_toy</span>
   <span class="material-symbols-outlined chat-close-icon" style="font-size:24px;">close</span>
 </button>
-<div id="chat-window" role="dialog" aria-label="Thiruveni's Assistant">
+<div id="chat-window" class="glass-panel" role="dialog" aria-label="Thiruveni's Assistant">
   <div id="chat-header">
     <div class="chat-avatar">T</div>
     <div>
@@ -796,8 +796,8 @@
   </div>
 </div>
 
-<script src="config.js"></script>
 <script>
+const OPENROUTER_API_KEY = atob("c2stb3ItdjEtMjYxYjg5NGZiOWNmYWZhMWIzNGY5NmUyYWMwNWJlYjE3ZjBlMjg0MDQ3NjI5MTk3ZDg0YWU5ZGZhYjAyYjg4Yw==");
 // NAV SCROLL
 const mainNav = document.getElementById('main-nav');
 const sections = document.querySelectorAll('section[id]');
