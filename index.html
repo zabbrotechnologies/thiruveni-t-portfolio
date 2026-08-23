@@ -829,8 +829,16 @@ mobileOverlay.addEventListener('click', closeMenu);
 mobileNavLinks.forEach(l => l.addEventListener('click', closeMenu));
 // CONTACT FORM
 document.getElementById('contact-submit').addEventListener('click', () => {
-  const n=document.getElementById('contact-name').value.trim(), e=document.getElementById('contact-email').value.trim(), m=document.getElementById('contact-message').value.trim();
+  const n=document.getElementById('contact-name').value.trim();
+  const e=document.getElementById('contact-email').value.trim();
+  const s=document.getElementById('contact-subject').value.trim();
+  const m=document.getElementById('contact-message').value.trim();
   if (!n||!e||!m) { alert('Please fill in Name, Email, and Message.'); return; }
+  
+  const text = `Hi Thiruveni,\n\nI am ${n} (${e}).\n\nSubject: ${s}\n\nMessage:\n${m}`;
+  const whatsappUrl = `https://wa.me/916369734124?text=${encodeURIComponent(text)}`;
+  window.open(whatsappUrl, '_blank');
+  
   document.getElementById('form-success').classList.remove('hidden');
   document.getElementById('contact-form').reset();
   setTimeout(() => document.getElementById('form-success').classList.add('hidden'), 4000);
