@@ -112,20 +112,49 @@
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { background-color: #fdf8f8; color: #1c1b1b; overflow-x: hidden; }
+    
+    /* Liquid Background */
+    .liquid-bg-container { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .liquid-blob { position: absolute; filter: blur(90px); opacity: 0.6; animation: morph 20s ease-in-out infinite alternate; border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+    .blob-1 { top: -10%; left: -10%; width: 70vw; height: 70vw; max-width: 800px; max-height: 800px; background: radial-gradient(circle at center, rgba(255,178,182,0.8) 0%, rgba(255,178,182,0) 70%); animation-delay: 0s; }
+    .blob-2 { bottom: -20%; right: -10%; width: 60vw; height: 60vw; max-width: 700px; max-height: 700px; background: radial-gradient(circle at center, rgba(124,42,52,0.3) 0%, rgba(124,42,52,0) 70%); animation-delay: -5s; }
+    .blob-3 { top: 30%; left: 40%; width: 50vw; height: 50vw; max-width: 600px; max-height: 600px; background: radial-gradient(circle at center, rgba(180,200,240,0.6) 0%, rgba(180,200,240,0) 70%); animation-delay: -10s; }
+    @keyframes morph {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+      50% { transform: translate(8%, 5%) scale(1.1) rotate(5deg); border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+      100% { transform: translate(-5%, 8%) scale(0.9) rotate(-5deg); border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+    }
+
+    /* Glassmorphism */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+    }
+    
+    /* Enhanced Scroll Animations */
+    .scroll-reveal { opacity: 0; transform: translateY(40px) scale(0.98); transition: opacity 0.8s cubic-bezier(0.2,0.8,0.2,1), transform 0.8s cubic-bezier(0.2,0.8,0.2,1); }
+    .scroll-reveal.visible { opacity: 1; transform: translateY(0) scale(1); }
+    .stagger-1 { transition-delay: 100ms; }
+    .stagger-2 { transition-delay: 200ms; }
+    .stagger-3 { transition-delay: 300ms; }
+    .stagger-4 { transition-delay: 400ms; }
     ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: #f1edec; }
     ::-webkit-scrollbar-thumb { background: #c4c7c7; border-radius: 3px; }
     ::-webkit-scrollbar-thumb:hover { background: #747878; }
     .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
     .icon-filled { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
-    .fade-in-up { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease-out, transform 0.7s ease-out; }
-    .fade-in-up.visible { opacity: 1; transform: translateY(0); }
-    .fade-in-left { opacity: 0; transform: translateX(-24px); transition: opacity 0.7s ease-out, transform 0.7s ease-out; }
+    .scroll-reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s cubic-bezier(0.2,0.8,0.2,1), transform 0.8s cubic-bezier(0.2,0.8,0.2,1); }
+    .scroll-reveal.visible { opacity: 1; transform: translateY(0); }
+    .fade-in-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.8s cubic-bezier(0.2,0.8,0.2,1), transform 0.8s cubic-bezier(0.2,0.8,0.2,1); }
     .fade-in-left.visible { opacity: 1; transform: translateX(0); }
-    .fade-in-right { opacity: 0; transform: translateX(24px); transition: opacity 0.7s ease-out, transform 0.7s ease-out; }
+    .fade-in-right { opacity: 0; transform: translateX(40px); transition: opacity 0.8s cubic-bezier(0.2,0.8,0.2,1), transform 0.8s cubic-bezier(0.2,0.8,0.2,1); }
     .fade-in-right.visible { opacity: 1; transform: translateX(0); }
-    #main-nav { transition: box-shadow 0.3s, background 0.3s; }
-    #main-nav.scrolled { box-shadow: 0 1px 20px rgba(28,27,27,0.08); background: rgba(253,248,248,0.96); backdrop-filter: blur(12px); }
+    #main-nav { transition: box-shadow 0.3s, background 0.3s, backdrop-filter 0.3s; }
+    #main-nav.scrolled { background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); border-bottom: 1px solid rgba(255,255,255,0.4); }
     .nav-link { position: relative; }
     .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #000; transition: width 0.3s ease; }
     .nav-link:hover::after, .nav-link.active::after { width: 100%; }
@@ -139,20 +168,20 @@
     .skill-tag { display: inline-block; padding: 4px 10px; background: rgba(28,27,27,0.05); border-radius: 2px; font-family: 'Hanken Grotesk', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #444748; transition: background 0.2s; }
     .skill-tag:hover { background: rgba(124,42,52,0.08); color: #7c2a34; }
     .skill-tag-burgundy { background: rgba(124,42,52,0.08); color: #7c2a34; }
-    .project-card { transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94), box-shadow 0.4s ease; background: #fff; }
-    .project-card:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(0,0,0,0.07); }
-    .form-field { background: transparent; border: none; border-bottom: 1px solid #c4c7c7; border-radius: 0; padding: 0 0 10px 0; width: 100%; font-family: 'Hanken Grotesk', sans-serif; font-size: 16px; color: #1c1b1b; transition: border-color 0.3s; outline: none; }
-    .form-field:focus { border-bottom-color: #000; }
-    .form-field::placeholder { color: #c4c7c7; }
-    .stat-card { border: 1px solid rgba(28,27,27,0.06); background: #fff; transition: transform 0.3s, box-shadow 0.3s; }
-    .stat-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.06); }
+    .project-card { transition: transform 0.5s cubic-bezier(0.2,0.8,0.2,1), box-shadow 0.5s ease; border-radius: 16px; overflow: hidden; }
+    .project-card:hover { transform: translateY(-8px) scale(1.01); box-shadow: 0 25px 60px rgba(0,0,0,0.1); }
+    .form-field { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.5); border-radius: 8px; padding: 12px 16px; width: 100%; font-family: 'Hanken Grotesk', sans-serif; font-size: 16px; color: #1c1b1b; transition: all 0.3s; outline: none; }
+    .form-field:focus { background: rgba(255,255,255,0.5); border-color: #000; box-shadow: 0 0 0 2px rgba(0,0,0,0.05); }
+    .form-field::placeholder { color: #888; }
+    .stat-card { transition: transform 0.4s cubic-bezier(0.2,0.8,0.2,1), box-shadow 0.4s; border-radius: 12px; }
+    .stat-card:hover { transform: translateY(-5px) scale(1.02); box-shadow: 0 15px 35px rgba(0,0,0,0.08); }
     #chat-toggle { position: fixed; bottom: 32px; right: 32px; z-index: 999; width: 56px; height: 56px; border-radius: 50%; background: #000; color: #fff; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,0.25); transition: transform 0.3s, background 0.3s; }
     #chat-toggle:hover { transform: scale(1.1); background: #313030; }
     #chat-toggle .chat-open-icon { transition: opacity 0.2s, transform 0.2s; }
     #chat-toggle .chat-close-icon { position: absolute; opacity: 0; transform: rotate(-90deg); transition: opacity 0.2s, transform 0.2s; }
     #chat-toggle.open .chat-open-icon { opacity: 0; transform: rotate(90deg); }
     #chat-toggle.open .chat-close-icon { opacity: 1; transform: rotate(0deg); }
-    #chat-window { position: fixed; bottom: 100px; right: 32px; z-index: 998; width: 380px; max-height: 560px; background: #fff; border-radius: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.15); display: flex; flex-direction: column; transform: translateY(20px) scale(0.95); opacity: 0; pointer-events: none; transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), opacity 0.3s ease; overflow: hidden; }
+    #chat-window { position: fixed; bottom: 100px; right: 32px; z-index: 998; width: 380px; max-height: 560px; border-radius: 16px; display: flex; flex-direction: column; transform: translateY(30px) scale(0.9); opacity: 0; pointer-events: none; transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1), opacity 0.4s ease; overflow: hidden; }
     #chat-window.open { transform: translateY(0) scale(1); opacity: 1; pointer-events: all; }
     #chat-header { background: #000; color: #fff; padding: 16px 20px; display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
     #chat-header .chat-avatar { width: 36px; height: 36px; border-radius: 50%; background: #313030; display: flex; align-items: center; justify-content: center; font-family: 'Bodoni Moda', serif; font-size: 14px; font-weight: 600; flex-shrink: 0; }
@@ -191,10 +220,17 @@
     }
   </style>
 </head>
-<body class="font-body-md text-body-md antialiased">
+<body class="font-body-md text-body-md antialiased relative z-0">
+
+<!-- LIQUID BACKGROUND -->
+<div class="liquid-bg-container">
+  <div class="liquid-blob blob-1"></div>
+  <div class="liquid-blob blob-2"></div>
+  <div class="liquid-blob blob-3"></div>
+</div>
 
 <!-- NAV -->
-<nav id="main-nav" class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-sm border-b border-outline-variant/10">
+<nav id="main-nav" class="fixed top-0 w-full z-50 transition-all duration-300">
   <div class="flex justify-between items-center max-w-container-max mx-auto px-5 md:px-margin-edge py-4">
     <a href="#home" class="font-headline-md text-2xl tracking-tighter text-primary">T.T.</a>
     <div class="hidden md:flex items-center gap-8">
@@ -214,7 +250,7 @@
 </nav>
 
 <!-- MOBILE MENU -->
-<div id="mobile-menu" class="fixed top-0 right-0 h-screen w-72 bg-surface-container-lowest z-[60] shadow-ambient-hover flex flex-col pt-24 px-8 gap-6">
+<div id="mobile-menu" class="glass-panel fixed top-0 right-0 h-screen w-72 z-[60] flex flex-col pt-24 px-8 gap-6 border-l border-white/40">
   <button id="mobile-close" class="absolute top-5 right-5 text-primary"><span class="material-symbols-outlined">close</span></button>
   <a href="#about" class="mobile-nav-link font-label-caps text-label-caps text-secondary hover:text-primary transition-colors border-b border-outline-variant/10 pb-4">About</a>
   <a href="#education" class="mobile-nav-link font-label-caps text-label-caps text-secondary hover:text-primary transition-colors border-b border-outline-variant/10 pb-4">Education</a>
@@ -228,7 +264,7 @@
 <!-- HERO -->
 <section id="home" class="max-w-container-max mx-auto px-5 md:px-margin-edge pt-32 md:pt-40 pb-20 md:pb-section-gap">
   <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
-    <div class="md:col-span-7 space-y-6 fade-in-left">
+    <div class="md:col-span-7 space-y-6 scroll-reveal stagger-1">
       <p class="section-eyebrow flex items-center gap-3"><span class="section-header-line"></span>MBA Student · HR &amp; Logistics</p>
       <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary leading-tight">
         Strategy.<br/>Systems.<br/><span class="italic text-burgundy-light">Impact.</span>
@@ -241,25 +277,25 @@
         <a href="#contact" id="hero-cta-connect" class="border border-primary text-primary font-label-caps text-label-caps px-8 py-4 rounded hover:bg-surface-container transition-colors duration-300">Let's Connect</a>
       </div>
       <div class="flex flex-wrap gap-4 pt-4">
-        <div class="stat-card p-4 rounded flex-1 min-w-[120px]">
+        <div class="stat-card glass-panel p-4 rounded flex-1 min-w-[120px]">
           <p class="text-2xl text-primary font-bold" style="font-family:'Bodoni Moda',serif;">8.58</p>
           <p class="font-label-caps text-label-caps text-secondary mt-1">MBA CGPA</p>
         </div>
-        <div class="stat-card p-4 rounded flex-1 min-w-[120px]">
+        <div class="stat-card glass-panel p-4 rounded flex-1 min-w-[120px]">
           <p class="text-2xl text-primary font-bold" style="font-family:'Bodoni Moda',serif;">1</p>
           <p class="font-label-caps text-label-caps text-secondary mt-1">Publication</p>
         </div>
-        <div class="stat-card p-4 rounded flex-1 min-w-[120px]">
+        <div class="stat-card glass-panel p-4 rounded flex-1 min-w-[120px]">
           <p class="text-2xl text-primary font-bold" style="font-family:'Bodoni Moda',serif;">4+</p>
           <p class="font-label-caps text-label-caps text-secondary mt-1">Certifications</p>
         </div>
-        <div class="stat-card p-4 rounded flex-1 min-w-[120px]">
+        <div class="stat-card glass-panel p-4 rounded flex-1 min-w-[120px]">
           <p class="text-2xl text-primary font-bold" style="font-family:'Bodoni Moda',serif;">100+</p>
           <p class="font-label-caps text-label-caps text-secondary mt-1">Event Managed</p>
         </div>
       </div>
     </div>
-    <div class="md:col-span-5 flex justify-center md:justify-end mt-10 md:mt-0 fade-in-right">
+    <div class="md:col-span-5 flex justify-center md:justify-end mt-10 md:mt-0 scroll-reveal">
       <div class="portrait-frame w-full max-w-2xl">
         <img src="assets/thiruveni_bg_removed.png" alt="Thiruveni T — MBA Student" class="portrait-img w-full h-auto object-cover scale-110 md:scale-125 origin-bottom md:-translate-y-8"/>
       </div>
@@ -268,7 +304,7 @@
 </section>
 
 <!-- BRAND STATEMENT -->
-<section class="bg-primary text-on-primary py-20 md:py-28 px-5 md:px-margin-edge fade-in-up">
+<section class="bg-primary text-on-primary py-20 md:py-28 px-5 md:px-margin-edge scroll-reveal">
   <div class="max-w-container-max mx-auto text-center">
     <h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg leading-tight">
       Analytical by instinct.<br/>Strategic by training.<br/>
@@ -279,7 +315,7 @@
 
 <!-- ABOUT -->
 <section id="about" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap">
-  <div class="fade-in-up">
+  <div class="scroll-reveal">
     <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>01 — About</p>
     <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
       <div class="md:col-span-5">
@@ -296,22 +332,22 @@
           My philosophy centers on data-driven problem-solving — understanding the numbers, identifying the root cause, and never losing sight of the human element that drives real organizational value.
         </p>
         <div class="grid grid-cols-2 gap-4">
-          <div class="p-6 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded stat-card">
+          <div class="p-6 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded stat-card">
             <span class="material-symbols-outlined text-burgundy-light mb-3 text-3xl icon-filled">inventory_2</span>
             <h4 class="font-label-caps text-label-caps mb-1">Specialization</h4>
             <p class="text-sm text-secondary">Logistics &amp; Supply Chain Management</p>
           </div>
-          <div class="p-6 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded stat-card">
+          <div class="p-6 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded stat-card">
             <span class="material-symbols-outlined text-burgundy-light mb-3 text-3xl icon-filled">groups</span>
             <h4 class="font-label-caps text-label-caps mb-1">HR Focus</h4>
             <p class="text-sm text-secondary">Human Resources &amp; People Management</p>
           </div>
-          <div class="p-6 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded stat-card">
+          <div class="p-6 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded stat-card">
             <span class="material-symbols-outlined text-burgundy-light mb-3 text-3xl icon-filled">article</span>
             <h4 class="font-label-caps text-label-caps mb-1">Publication</h4>
             <p class="text-sm text-secondary">ESG Practices in Enterprises (March 2026)</p>
           </div>
-          <div class="p-6 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded stat-card">
+          <div class="p-6 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded stat-card">
             <span class="material-symbols-outlined text-burgundy-light mb-3 text-3xl icon-filled">event</span>
             <h4 class="font-label-caps text-label-caps mb-1">Event Coordinator</h4>
             <p class="text-sm text-secondary">HR Games, Dance Competitions &amp; More</p>
@@ -346,7 +382,7 @@
 
 <!-- EDUCATION -->
 <section id="education" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap">
-  <div class="fade-in-up">
+  <div class="scroll-reveal">
     <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>02 — Education</p>
     <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
       <div class="md:col-span-8">
@@ -367,7 +403,7 @@
             <span class="skill-tag">Logistics</span>
           </div>
         </div>
-        <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest p-6 md:p-8 rounded-lg shadow-ambient border border-outline-variant/10">
+        <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest glass-panel p-6 md:p-8 rounded-lg shadow-ambient border border-outline-variant/10">
           <div class="flex justify-between items-start mb-6">
             <h4 class="font-headline-md text-2xl">Master of Business Administration</h4>
             <span class="skill-tag skill-tag-burgundy ml-4 whitespace-nowrap">CGPA: 8.58</span>
@@ -402,7 +438,7 @@
             <span class="skill-tag">Research Skills</span>
           </div>
         </div>
-        <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest p-6 md:p-8 rounded-lg shadow-ambient border border-outline-variant/10">
+        <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest glass-panel p-6 md:p-8 rounded-lg shadow-ambient border border-outline-variant/10">
           <div class="flex justify-between items-start mb-6">
             <h4 class="font-headline-md text-2xl">Bachelor of Science — Zoology</h4>
             <span class="skill-tag ml-4 whitespace-nowrap">CGPA: 7.91</span>
@@ -418,7 +454,7 @@
 
 <!-- EXPERIENCE -->
 <section id="experience" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap">
-  <div class="fade-in-up">
+  <div class="scroll-reveal">
     <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>03 — Experience</p>
     <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
       <div class="md:col-span-8">
@@ -438,7 +474,7 @@
           <span class="skill-tag">Recruitment</span>
         </div>
       </div>
-      <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest p-6 md:p-8 rounded-lg shadow-ambient border-l-4 border-burgundy-light">
+      <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest glass-panel p-6 md:p-8 rounded-lg shadow-ambient border-l-4 border-burgundy-light">
         <h4 class="font-headline-md text-2xl mb-6">HR Operations &amp; Statutory Processes</h4>
         <ul class="space-y-4">
           <li class="flex items-start gap-4">
@@ -475,7 +511,7 @@
           <span class="skill-tag">5-Why Analysis</span>
         </div>
       </div>
-      <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest p-6 md:p-8 rounded-lg shadow-ambient border border-outline-variant/10">
+      <div class="md:col-span-7 md:col-start-6 bg-surface-container-lowest glass-panel p-6 md:p-8 rounded-lg shadow-ambient border border-outline-variant/10">
         <h4 class="font-headline-md text-2xl mb-6">Retail Operations &amp; Supply Chain Study</h4>
         <ul class="space-y-4">
           <li class="flex items-start gap-4">
@@ -502,7 +538,7 @@
 
 <!-- PROJECTS -->
 <section id="projects" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap">
-  <div class="fade-in-up">
+  <div class="scroll-reveal">
     <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>04 — Projects &amp; Publications</p>
     <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
       <div class="md:col-span-8">
@@ -512,7 +548,7 @@
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
       <!-- Featured -->
-      <div class="project-card md:col-span-2 rounded-lg overflow-hidden shadow-ambient flex flex-col md:flex-row">
+      <div class="project-card glass-panel md:col-span-2 rounded-lg overflow-hidden shadow-ambient flex flex-col md:flex-row">
         <div class="md:w-1/2 bg-surface-container-high relative min-h-[260px] md:min-h-auto">
           <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Warehouse Operations" class="absolute inset-0 w-full h-full object-cover">
         </div>
@@ -540,7 +576,7 @@
         </div>
       </div>
       <!-- Publication -->
-      <div class="project-card rounded-lg overflow-hidden shadow-ambient flex flex-col">
+      <div class="project-card glass-panel rounded-lg overflow-hidden shadow-ambient flex flex-col">
         <div class="min-h-[200px] bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
         </div>
         <div class="p-8 flex-1 flex flex-col border-t border-outline-variant/10">
@@ -551,7 +587,7 @@
         </div>
       </div>
       <!-- Business Study -->
-      <div class="project-card rounded-lg overflow-hidden shadow-ambient flex flex-col">
+      <div class="project-card glass-panel rounded-lg overflow-hidden shadow-ambient flex flex-col">
         <div class="min-h-[200px] bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
         </div>
         <div class="p-8 flex-1 flex flex-col border-t border-outline-variant/10">
@@ -568,25 +604,25 @@
 <div class="editorial-divider max-w-container-max mx-auto px-5 md:px-margin-edge"></div>
 
 <!-- CERTIFICATIONS -->
-<section class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap fade-in-up">
+<section class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap scroll-reveal">
   <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>05 — Certifications</p>
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
-    <div class="stat-card p-6 rounded-lg">
+    <div class="stat-card glass-panel p-6 rounded-lg">
       <span class="material-symbols-outlined text-burgundy-light mb-4 text-3xl icon-filled">verified</span>
       <h4 class="font-label-caps text-label-caps mb-2">Coursera</h4>
       <p class="font-body-md text-body-md text-secondary">Logistics and Supply Chain Management</p>
     </div>
-    <div class="stat-card p-6 rounded-lg">
+    <div class="stat-card glass-panel p-6 rounded-lg">
       <span class="material-symbols-outlined text-burgundy-light mb-4 text-3xl icon-filled">verified</span>
       <h4 class="font-label-caps text-label-caps mb-2">NPTEL · 2026</h4>
       <p class="font-body-md text-body-md text-secondary">Principles of Management</p>
     </div>
-    <div class="stat-card p-6 rounded-lg">
+    <div class="stat-card glass-panel p-6 rounded-lg">
       <span class="material-symbols-outlined text-burgundy-light mb-4 text-3xl icon-filled">pending</span>
       <h4 class="font-label-caps text-label-caps mb-2">NPTEL · In Progress</h4>
       <p class="font-body-md text-body-md text-secondary">Operations and Supply Chain Management</p>
     </div>
-    <div class="stat-card p-6 rounded-lg">
+    <div class="stat-card glass-panel p-6 rounded-lg">
       <span class="material-symbols-outlined text-burgundy-light mb-4 text-3xl icon-filled">verified</span>
       <h4 class="font-label-caps text-label-caps mb-2">Microsoft</h4>
       <p class="font-body-md text-body-md text-secondary">MS Excel Certification</p>
@@ -597,7 +633,7 @@
 <div class="editorial-divider max-w-container-max mx-auto px-5 md:px-margin-edge"></div>
 
 <!-- ACHIEVEMENTS -->
-<section id="achievements" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap fade-in-up">
+<section id="achievements" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap scroll-reveal">
   <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>06 — Achievements &amp; Co-Curricular</p>
   <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
     <div class="md:col-span-5 flex flex-col">
@@ -608,7 +644,7 @@
       </div>
     </div>
     <div class="md:col-start-7 md:col-span-6 space-y-4">
-      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
+      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
         <div class="w-10 h-10 rounded-full bg-burgundy-light/10 flex items-center justify-center shrink-0">
           <span class="material-symbols-outlined text-burgundy-light icon-filled" style="font-size:20px;">emoji_events</span>
         </div>
@@ -617,7 +653,7 @@
           <p class="font-body-md text-body-md text-secondary">Fathima College of Arts and Science, Madurai · Inter-college HR competition recognizing strategic HR thinking.</p>
         </div>
       </div>
-      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
+      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
         <div class="w-10 h-10 rounded-full bg-burgundy-light/10 flex items-center justify-center shrink-0">
           <span class="material-symbols-outlined text-burgundy-light icon-filled" style="font-size:20px;">emoji_events</span>
         </div>
@@ -626,7 +662,7 @@
           <p class="font-body-md text-body-md text-secondary">PSNA College of Engineering and Technology, Dindigul · Recognized for professional excellence and executive presence.</p>
         </div>
       </div>
-      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
+      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
         <div class="w-10 h-10 rounded-full bg-burgundy-light/10 flex items-center justify-center shrink-0">
           <span class="material-symbols-outlined text-burgundy-light icon-filled" style="font-size:20px;">manage_accounts</span>
         </div>
@@ -635,7 +671,7 @@
           <p class="font-body-md text-body-md text-secondary">Inter-College Meet · Managed event activities for <strong class="text-primary">100+ participants</strong>.</p>
         </div>
       </div>
-      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
+      <div class="flex items-start gap-4 p-5 bg-surface-container-lowest glass-panel shadow-ambient border border-outline-variant/10 rounded-lg stat-card">
         <div class="w-10 h-10 rounded-full bg-burgundy-light/10 flex items-center justify-center shrink-0">
           <span class="material-symbols-outlined text-burgundy-light icon-filled" style="font-size:20px;">music_note</span>
         </div>
@@ -651,11 +687,11 @@
 <div class="editorial-divider max-w-container-max mx-auto px-5 md:px-margin-edge"></div>
 
 <!-- CONTACT -->
-<section id="contact" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap fade-in-up">
+<section id="contact" class="max-w-container-max mx-auto px-5 md:px-margin-edge py-20 md:py-section-gap scroll-reveal">
   <p class="section-eyebrow mb-10 flex items-center gap-3"><span class="section-header-line"></span>07 — Contact</p>
   <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
-    <div class="md:col-span-8 mb-10 md:mb-0">
-      <h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8">Let's build something<br/>meaningful.</h2>
+    <div class="md:col-span-7 scroll-reveal">
+      <h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight leading-[1.1] mb-6">Let's build something<br/>meaningful.</h2>
       <p class="font-body-lg text-body-lg text-secondary max-w-xl">Currently seeking internship and entry-level opportunities in Logistics, Supply Chain Management, or HR roles.</p>
     </div>
     <div class="md:col-span-4 md:col-start-9 flex flex-col gap-6 justify-center">
@@ -677,7 +713,7 @@
     </div>
   </div>
   <div class="mt-16 grid grid-cols-1 md:grid-cols-12 gap-gutter">
-    <div class="md:col-span-8 bg-surface-container-lowest p-8 md:p-12 shadow-ambient rounded-lg border border-outline-variant/10">
+    <div class="md:col-span-8 bg-surface-container-lowest glass-panel p-8 md:p-12 shadow-ambient rounded-lg border border-outline-variant/10">
       <h3 class="font-headline-md text-headline-md mb-8">Send a Message</h3>
       <form id="contact-form" class="flex flex-col gap-10">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -774,7 +810,7 @@ window.addEventListener('scroll', () => {
   navLinks.forEach(l => { l.classList.remove('active'); if (l.getAttribute('href') === '#' + current) l.classList.add('active'); });
 });
 // FADE OBSERVER
-const fadeEls = document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right');
+const fadeEls = document.querySelectorAll('.scroll-reveal');
 const observer = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
 }, { threshold: 0.1 });
@@ -824,6 +860,8 @@ Contact: thiruveni3108@gmail.com, +91 6369734124.`;
       method: "POST",
       headers: {
         "Authorization": `Bearer ${OPENROUTER_API_KEY}`,
+        "HTTP-Referer": window.location.href,
+        "X-Title": "Thiruveni Portfolio Chat",
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
@@ -831,7 +869,8 @@ Contact: thiruveni3108@gmail.com, +91 6369734124.`;
         messages: [
           { role: "system", content: systemPrompt },
           { role: "user", content: query }
-        ]
+        ],
+        reasoning: { enabled: true }
       })
     });
     
