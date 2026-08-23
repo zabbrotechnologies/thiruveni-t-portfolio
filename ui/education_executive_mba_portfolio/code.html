@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>A. Sterling - Education</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#c9656e",
+                        "on-tertiary-fixed": "#40000d",
+                        "secondary": "#5e5e5b",
+                        "background": "#fdf8f8",
+                        "tertiary": "#000000",
+                        "on-primary-container": "#858383",
+                        "primary-container": "#1c1b1b",
+                        "surface-container": "#f1edec",
+                        "on-primary-fixed": "#1c1b1b",
+                        "tertiary-container": "#40000d",
+                        "surface-tint": "#5f5e5e",
+                        "surface-dim": "#ddd9d8",
+                        "on-secondary-container": "#63635f",
+                        "on-surface": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#313030",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed": "#ffdadb",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#444748",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fdf8f8",
+                        "secondary-fixed": "#e4e2dd",
+                        "tertiary-fixed-dim": "#ffb2b6",
+                        "outline": "#747878",
+                        "secondary-fixed-dim": "#c8c6c2",
+                        "on-secondary-fixed": "#1b1c19",
+                        "on-background": "#1c1b1b",
+                        "inverse-on-surface": "#f4f0ef",
+                        "primary": "#000000",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#474744",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e5e2e1",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-tertiary-fixed-variant": "#7c2a34",
+                        "secondary-container": "#e1dfdb",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-bright": "#fdf8f8",
+                        "inverse-primary": "#c8c6c5",
+                        "surface-container-low": "#f7f3f2",
+                        "primary-fixed": "#e5e2e1",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#ebe7e6",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-edge": "64px",
+                        "stack-md": "24px",
+                        "stack-sm": "12px",
+                        "section-gap": "160px",
+                        "stack-lg": "80px",
+                        "container-max": "1280px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Bodoni Moda"],
+                        "headline-md": ["Bodoni Moda"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "quote": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.8", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "quote": ["24px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    },
+                    "boxShadow": {
+                        "ambient": "0 10px 30px rgba(0, 0, 0, 0.04)"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.secondary-fixed'); }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="text-primary font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background docked full-width top-0 z-50 sticky transition-all duration-300" id="top-nav">
+<div class="flex justify-between items-center w-full px-margin-edge py-6 max-w-container-max mx-auto bg-background dark:bg-background">
+<a class="font-headline-md text-headline-md font-semibold text-primary dark:text-on-background tracking-tight" href="#">
+                A. Sterling
+            </a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300 opacity-80 hover:opacity-100" href="#">Experience</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300 opacity-80 hover:opacity-100" href="#">Insights</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-on-background border-b border-primary pb-1 hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">About</a>
+</nav>
+<button class="hidden md:inline-flex bg-primary text-on-primary px-6 py-3 rounded hover:bg-primary/90 transition-colors duration-300 font-label-caps text-label-caps">
+                Let's Connect
+            </button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="px-margin-edge py-section-gap max-w-container-max mx-auto">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-10 md:col-start-2 lg:col-span-8 lg:col-start-3 text-center">
+<span class="font-label-caps text-label-caps text-on-tertiary-fixed-variant mb-6 block tracking-widest">Academic Foundations</span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-8">
+                        Rigorous intellect applied to complex strategic challenges.
+                    </h1>
+</div>
+</div>
+</section>
+<!-- Education Timeline -->
+<section class="px-margin-edge pb-section-gap max-w-container-max mx-auto relative">
+<!-- Timeline Line -->
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-primary opacity-10 transform -translate-x-1/2"></div>
+<!-- Milestone 01: MBA -->
+<div class="grid grid-cols-12 gap-gutter mb-stack-lg md:mb-section-gap relative">
+<!-- Mobile Number -->
+<div class="col-span-12 md:hidden mb-4">
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-tertiary-fixed-variant opacity-20">01</span>
+</div>
+<!-- Content Left/Right Alternation -->
+<div class="col-span-12 md:col-span-5 flex flex-col justify-center text-left md:text-right">
+<div class="hidden md:block absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-primary z-10 border-4 border-secondary-fixed"></div>
+<span class="font-label-caps text-label-caps text-on-tertiary-fixed-variant mb-2 block">2023 — Present</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Master of Business Administration</h2>
+<h3 class="font-body-lg text-body-lg text-on-surface-variant italic mb-6">Harvard Business School</h3>
+<div class="flex flex-wrap gap-2 md:justify-end mb-6">
+<span class="px-3 py-1 bg-primary/5 rounded font-label-caps text-label-caps text-primary">Strategy</span>
+<span class="px-3 py-1 bg-primary/5 rounded font-label-caps text-label-caps text-primary">Finance</span>
+<span class="px-3 py-1 bg-primary/5 rounded font-label-caps text-label-caps text-primary">Leadership</span>
+</div>
+</div>
+<!-- Spacer for timeline on desktop -->
+<div class="hidden md:flex col-span-2 justify-center items-center relative">
+<span class="font-display-lg text-display-lg text-on-tertiary-fixed-variant opacity-10 bg-secondary-fixed py-8 z-10">01</span>
+</div>
+<!-- Image/Context Right -->
+<div class="col-span-12 md:col-span-5">
+<div class="bg-surface rounded-lg shadow-ambient p-8 h-full flex flex-col justify-center border border-primary/5">
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Focusing on corporate strategy and financial restructuring in volatile markets. Engaged in case method learning, analyzing hundreds of business scenarios to develop rapid, robust decision-making frameworks.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant mr-3 mt-1 text-sm">diamond</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Co-President, Management Consulting Club</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant mr-3 mt-1 text-sm">diamond</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Baker Scholar Candidate (Top 5% of class)</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Milestone 02: Undergrad -->
+<div class="grid grid-cols-12 gap-gutter relative">
+<!-- Mobile Number -->
+<div class="col-span-12 md:hidden mb-4">
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-tertiary-fixed-variant opacity-20">02</span>
+</div>
+<!-- Image/Context Left (Alternating layout on desktop) -->
+<div class="col-span-12 md:col-span-5 order-2 md:order-1">
+<div class="bg-surface rounded-lg shadow-ambient p-8 h-full flex flex-col justify-center border border-primary/5">
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Developed a strong quantitative foundation paired with critical analysis. Graduated with highest honors, completing a thesis on the economic impacts of early-stage venture capital in emerging markets.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant mr-3 mt-1 text-sm">diamond</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Summa Cum Laude, Phi Beta Kappa</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Spacer for timeline on desktop -->
+<div class="hidden md:flex col-span-2 justify-center items-center relative order-2">
+<span class="font-display-lg text-display-lg text-on-tertiary-fixed-variant opacity-10 bg-secondary-fixed py-8 z-10">02</span>
+</div>
+<!-- Content Right Alternation -->
+<div class="col-span-12 md:col-span-5 flex flex-col justify-center text-left order-1 md:order-3">
+<div class="hidden md:block absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-primary z-10 border-4 border-secondary-fixed"></div>
+<span class="font-label-caps text-label-caps text-on-tertiary-fixed-variant mb-2 block">2015 — 2019</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Bachelor of Arts in Economics</h2>
+<h3 class="font-body-lg text-body-lg text-on-surface-variant italic mb-6">Yale University</h3>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-3 py-1 bg-primary/5 rounded font-label-caps text-label-caps text-primary">Economics</span>
+<span class="px-3 py-1 bg-primary/5 rounded font-label-caps text-label-caps text-primary">Data Analysis</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container full-width bottom-0 border-t border-outline-variant/20 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-margin-edge py-stack-lg max-w-container-max mx-auto gap-stack-md">
+<div class="font-headline-md text-headline-md text-primary dark:text-on-surface">
+                A. Sterling
+            </div>
+<nav class="flex flex-col md:flex-row gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Executive Summary</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Contact</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Privacy</a>
+</nav>
+<div class="font-body-md text-body-md text-primary dark:text-on-surface opacity-60">
+                © 2024 Alexandra Sterling. All Rights Reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for TopAppBar shadow
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('top-nav');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-ambient');
+            } else {
+                nav.classList.remove('shadow-ambient');
+            }
+        });
+    </script>
+</body></html>

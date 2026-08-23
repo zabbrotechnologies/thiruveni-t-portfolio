@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>A. Sterling | Projects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#c9656e",
+                      "on-tertiary-fixed": "#40000d",
+                      "secondary": "#5e5e5b",
+                      "background": "#fdf8f8",
+                      "tertiary": "#000000",
+                      "on-primary-container": "#858383",
+                      "primary-container": "#1c1b1b",
+                      "surface-container": "#f1edec",
+                      "on-primary-fixed": "#1c1b1b",
+                      "tertiary-container": "#40000d",
+                      "surface-tint": "#5f5e5e",
+                      "surface-dim": "#ddd9d8",
+                      "on-secondary-container": "#63635f",
+                      "on-surface": "#1c1b1b",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#313030",
+                      "outline-variant": "#c4c7c7",
+                      "tertiary-fixed": "#ffdadb",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#444748",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#fdf8f8",
+                      "secondary-fixed": "#e4e2dd",
+                      "tertiary-fixed-dim": "#ffb2b6",
+                      "outline": "#747878",
+                      "secondary-fixed-dim": "#c8c6c2",
+                      "on-secondary-fixed": "#1b1c19",
+                      "on-background": "#1c1b1b",
+                      "inverse-on-surface": "#f4f0ef",
+                      "primary": "#000000",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed-variant": "#474744",
+                      "on-primary": "#ffffff",
+                      "surface-container-highest": "#e5e2e1",
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#e5e2e1",
+                      "on-primary-fixed-variant": "#474746",
+                      "on-tertiary-fixed-variant": "#7c2a34",
+                      "secondary-container": "#e1dfdb",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "surface-bright": "#fdf8f8",
+                      "inverse-primary": "#c8c6c5",
+                      "surface-container-low": "#f7f3f2",
+                      "primary-fixed": "#e5e2e1",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#ebe7e6",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-edge": "64px",
+                      "stack-md": "24px",
+                      "stack-sm": "12px",
+                      "section-gap": "160px",
+                      "stack-lg": "80px",
+                      "container-max": "1280px",
+                      "gutter": "32px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": [
+                              "Bodoni Moda"
+                      ],
+                      "headline-md": [
+                              "Bodoni Moda"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Bodoni Moda"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "quote": [
+                              "Bodoni Moda"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.8",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "quote": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Ambient shadow utility as specified */
+        .shadow-ambient {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+        }
+        
+        /* Smooth hover transition for case study cards */
+        .case-card {
+            transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s ease;
+        }
+        .case-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+        }
+        
+        /* Subtle image zoom on card hover */
+        .case-card:hover .case-img {
+            transform: scale(1.03);
+        }
+        .case-img {
+            transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-tertiary-fixed-dim selection:text-tertiary-container">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background docked full-width top-0 sticky z-50 transition-all duration-300" id="global-nav">
+<div class="flex justify-between items-center w-full px-5 md:px-margin-edge py-6 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-semibold text-primary dark:text-on-background tracking-tight" href="#">
+                A. Sterling
+            </a>
+<nav class="hidden md:flex gap-8 items-center">
+<!-- Exact active nav matching logic applied: "Experience" mapped to Projects/Case Studies -->
+<a class="font-label-caps text-label-caps text-primary dark:text-on-background border-b border-primary pb-1 opacity-80 transition-opacity duration-200" href="#">Experience</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Insights</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="hidden md:block">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded tracking-widest hover:bg-inverse-surface transition-colors">
+                    Let's Connect
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<main class="w-full">
+<!-- Hero Section -->
+<section class="w-full max-w-container-max mx-auto px-5 md:px-margin-edge pt-24 pb-section-gap">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-8 md:col-start-2">
+<span class="inline-block px-3 py-1 bg-surface-variant text-on-surface-variant font-label-caps text-label-caps rounded mb-stack-md">Selected Work</span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-stack-md">
+                        Strategic Initiatives &amp; Case Studies.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        A curated selection of academic rigour and applied consulting methodology. These projects represent deep dives into market expansion, operational efficiency, and data-driven transformation across global sectors.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Project Grid -->
+<section class="w-full max-w-container-max mx-auto px-5 md:px-margin-edge pb-section-gap">
+<!-- Category Filter (Editorial style) -->
+<div class="flex flex-wrap gap-6 mb-16 border-b border-outline-variant/20 pb-4">
+<button class="font-label-caps text-label-caps text-primary border-b border-primary pb-1">All Projects</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Business Strategy</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Marketing</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Data Analytics</button>
+</div>
+<!-- Bento/Asymmetric Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter md:gap-y-24">
+<!-- Project 1: Large Featured (Strategy) -->
+<article class="col-span-1 md:col-span-12 group case-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-ambient">
+<div class="grid grid-cols-1 md:grid-cols-12 h-full">
+<div class="md:col-span-7 h-64 md:h-[600px] overflow-hidden bg-surface-container">
+<img alt="Market Entry Strategy Visual" class="w-full h-full object-cover case-img" data-alt="A sophisticated flat-lay composition showing printed business charts, a sleek modern tablet displaying market analysis, and a minimalist black coffee cup on a warm ivory desk. The lighting is soft and natural, emphasizing the premium textures of high-quality paper. The color palette is strictly deep charcoal, warm ivory, and subtle champagne gold accents, reflecting a high-stakes management consulting aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7_BBtgoMYe2VEqbHYMwrgZnPqP2oeknYdizPGnA-5fHjtKAr3tgM8Eekq4Lu53bGt-qTq0M8RmnfagABXC2gtwrZUnVkCMhehfl64aG2A3Qn90km3l_RelA4Cd6y4ud0yavsSa0yTKO01Ncv-g1lIpN8nSMXYq3Ahnv_bSbGW7dj_0DYeuOMtBfoU8dbGY794PVCwdSni7B5Chj605LX_vNC3Q7kbvks-YpFElEIBc-VxicYBgS67"/>
+</div>
+<div class="md:col-span-5 p-8 md:p-12 flex flex-col justify-center border-t md:border-t-0 md:border-l border-outline-variant/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant font-label-caps text-[10px] uppercase rounded">Business Strategy</span>
+<span class="w-8 h-[1px] bg-outline-variant/50"></span>
+<span class="font-label-caps text-label-caps text-outline">Q3 2023</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6 group-hover:text-tertiary-container transition-colors">Omnichannel Market Entry: European Luxury Retail</h2>
+<div class="space-y-6 mb-8">
+<div>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-2">The Problem</h3>
+<p class="font-body-md text-body-md text-secondary">A legacy luxury brand faced stagnating growth in core European markets due to fragmented digital touchpoints and disconnected physical retail experiences.</p>
+</div>
+<div class="w-full h-[0.5px] bg-outline-variant/20"></div>
+<div>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-2">The Outcome</h3>
+<p class="font-body-md text-body-md text-secondary">Developed a comprehensive 3-year phased entry model, projecting a 24% revenue increase through synchronized inventory systems and experiential flagship renovations.</p>
+</div>
+</div>
+<div class="mt-auto pt-4">
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-on-tertiary-fixed-variant group/link" href="#">
+                                    Read Case Study
+                                    <span class="material-symbols-outlined text-[16px] group-hover/link:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- Project 2: Standard Card (Data Analytics) -->
+<article class="col-span-1 md:col-span-6 group case-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-ambient flex flex-col">
+<div class="h-64 overflow-hidden bg-surface-container">
+<img alt="Predictive Churn Model Visual" class="w-full h-full object-cover case-img" data-alt="An abstract data visualization artwork showing elegant, minimalist network graphs and flowing data streams in deep charcoal and subtle burgundy on a warm ivory background. The composition is highly structured and architectural, conveying precision and analytical rigor associated with enterprise data intelligence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNQvxmr1nc5RuM1ScP39xRgMWQ0bl1AxgDogH3WJDPvgBGq8-0zL4kdQXz9bj5T4-BpCRVMns-jSR5tfjeZxFlj0Yq24JPMuGZ3lHAycen5cgUs-rNAYrcrdnyy4KOlf_NroT1lXrivuvcN8G7Z9mg9RnEX4afk-n7vWHaTcxC0504oQpv1i9IR_r-kYKTkkFY3wzVnuWMufCVLztKK9BqFmJVLeGqlU6smfEaa7hkbEknJPHYcFLA"/>
+</div>
+<div class="p-8 flex-1 flex flex-col border-t border-outline-variant/10">
+<div class="mb-4">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant font-label-caps text-[10px] uppercase rounded">Data Analytics</span>
+</div>
+<h2 class="font-quote text-quote text-primary mb-6">Predictive Churn Modeling in SaaS</h2>
+<div class="space-y-4 mb-8 flex-1">
+<p class="font-body-md text-body-md text-secondary line-clamp-3">
+<span class="font-semibold text-primary">Problem:</span> High customer acquisition costs were undermined by an unpredictable 18% annual churn rate among enterprise clients.
+                            </p>
+<p class="font-body-md text-body-md text-secondary line-clamp-3">
+<span class="font-semibold text-primary">Outcome:</span> Built a random forest classifier identifying at-risk accounts 60 days prior to renewal, enabling targeted retention efforts that reduced churn to 12%.
+                            </p>
+</div>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary border-b border-transparent hover:border-primary pb-0.5 transition-colors w-max" href="#">
+                            View Methodology
+                        </a>
+</div>
+</article>
+<!-- Project 3: Standard Card (Marketing) -->
+<article class="col-span-1 md:col-span-6 group case-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-ambient flex flex-col">
+<div class="h-64 overflow-hidden bg-surface-container">
+<img alt="Brand Repositioning Visual" class="w-full h-full object-cover case-img" data-alt="A sophisticated editorial photograph of a minimalist billboard mock-up in a clean, modern urban setting. The billboard displays a high-end, abstract brand identity using deep charcoal and warm ivory tones. The lighting suggests early morning, casting long, elegant shadows and conveying a premium, aspirational brand positioning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1kZ7YU-TiKRF-HJbO8IwN8hiEpnBHR3ABRbaY2BrIvqr40OIRDmTd1F0SXGsobbwmNq1CHaSTSbntAs-CDjQzyxoQ0gFcwe-oz_V0E9KpR-eg2f9bjekv8_EA4RrXrW1WXpQW09qQG3CYgk5x3PGOsGhYOVZzBSNC-bvpj0vVmpAKQUZIUnsqRPV_mU2ukw7Bad-OYJVno_x6Z88ODOrdS-KnMKT2gsRg7W2VfLTmdHf0O2f9OzLb"/>
+</div>
+<div class="p-8 flex-1 flex flex-col border-t border-outline-variant/10">
+<div class="mb-4">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant font-label-caps text-[10px] uppercase rounded">Marketing</span>
+</div>
+<h2 class="font-quote text-quote text-primary mb-6">B2B Brand Repositioning Architecture</h2>
+<div class="space-y-4 mb-8 flex-1">
+<p class="font-body-md text-body-md text-secondary line-clamp-3">
+<span class="font-semibold text-primary">Problem:</span> A legacy logistics firm struggled to attract tech-forward clients due to an outdated brand perception and commoditized messaging.
+                            </p>
+<p class="font-body-md text-body-md text-secondary line-clamp-3">
+<span class="font-semibold text-primary">Outcome:</span> Architected a new brand narrative focusing on 'Intelligent Supply Chain Solutions,' supported by a redesigned visual identity and a targeted content marketing matrix.
+                            </p>
+</div>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary border-b border-transparent hover:border-primary pb-0.5 transition-colors w-max" href="#">
+                            View Campaign
+                        </a>
+</div>
+</article>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="w-full bg-surface-container-low py-section-gap px-5 md:px-margin-edge text-center">
+<div class="max-w-2xl mx-auto">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Discuss a Project</h2>
+<p class="font-body-md text-body-md text-secondary mb-8">Available for strategic consultations and collaborative deep-dives into complex business challenges.</p>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-8 py-4 rounded tracking-widest hover:bg-inverse-surface transition-colors shadow-ambient hover:shadow-lg">
+                    Contact Me
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container full-width bottom-0 border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-5 md:px-margin-edge py-stack-lg max-w-container-max mx-auto gap-stack-md">
+<div class="font-headline-md text-headline-md text-primary dark:text-on-surface">
+                A. Sterling
+            </div>
+<nav class="flex flex-wrap gap-6 md:gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Executive Summary</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Contact</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-on-tertiary-fixed-variant transition-colors duration-300" href="#">Privacy</a>
+</nav>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">
+                © 2024 Alexandra Sterling. All Rights Reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple header shadow on scroll for luxury feel
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('global-nav');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-ambient');
+                header.classList.replace('py-6', 'py-4');
+            } else {
+                header.classList.remove('shadow-ambient');
+                header.classList.replace('py-4', 'py-6');
+            }
+        });
+    </script>
+</body></html>
